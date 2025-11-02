@@ -1,0 +1,4 @@
+/mnt/d/findway/build/CMakeFiles/main.dir
+/mnt/d/findway/build/CMakeFiles/reverse.dir
+/mnt/d/findway/build/CMakeFiles/edit_cache.dir
+/mnt/d/findway/build/CMakeFiles/rebuild_cache.dir
